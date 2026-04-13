@@ -1,17 +1,19 @@
-# Bucharest Real Estate Price Estimator (ML + Streamlit)
+# Real Estate Price Estimator
 
-A small end-to-end machine learning project that estimates apartment/house prices in Bucharest based on listing features (rooms, surface, year, floor, etc.). It includes data preprocessing, model training, a Streamlit UI for single predictions, and batch CSV predictions.
+A small end-to-end machine learning project that estimates apartment/house prices, in this case is the city Bucharest, Romania in the year 2020.
 
 <img width="1919" height="915" alt="Screenshot 2026-01-25 135511" src="https://github.com/user-attachments/assets/3e18e021-15c5-4743-abb5-417fa741fb0e" />
 
-## What problem does it solve?
+## What It Does
 
-Real estate prices vary a lot by size, location, and building characteristics. This project helps you:
+- Takes property details (rooms, surface, floor, year, etc.) and returns a price estimate in EUR
+- Supports batch predictions — upload a CSV with multiple listings and download the results
+- Includes a quick data exploration view with stats and charts
+- Trains on your own data — swap in any compatible dataset and the model retrains from scratch
 
-- get a fast **price estimate in EUR** for a property given its features
-- run **batch predictions** for multiple listings from a CSV
-- do a quick **exploratory analysis** of the raw dataset
+## How It Works 
 
+The entire project is written in Python and kept intentionally simple — a few scripts handle data preprocessing and model training, while a Streamlit web app serves as the interface. Heavy lifting is done by well-known libraries, but the codebase itself stays minimal and easy to follow.
 
 ## How to run (Windows)
 
@@ -45,11 +47,5 @@ python 1.preprocessing.py
 python 3.training.py
 ```
 
-## App features
-
-- **Estimator**: single listing input → predicted price (EUR)
-- **Batch predictions**: upload a CSV and download results
-- **Data exploration**: quick stats + charts (uses `plotly` if installed)
-- **Language toggle**: RO/EN UI strings (simple in-app i18n)
 
 ## Thank you for your attention!
